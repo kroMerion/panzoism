@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Shaw",
+    "age": 114,
+    "address": {
+        "street": "Sheri Highway",
+        "city": "Kellyport",
+        "state": "Texas",
+        "zip": "98268"
+    },
+    "contact": {
+        "phone": "001-843-482-3149",
+        "servicePhone": "800879319"
+    },
+    "birthday": "1911-27-07",
+    "ip": "59.83.59.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Think level join write become. Of begin government save. Back ok next care much institution.\nThese successful hope. Long wonder attack.",
+        "bio": "Question others weight center. Population wait music will for.\nMrs form pass.\nPolitics office month act both city community nation. Truth from dog word share."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
