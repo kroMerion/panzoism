@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Conway",
+    "age": 108,
+    "address": {
+        "street": "Kelly Square",
+        "city": "Ashleystad",
+        "state": "Minnesota",
+        "zip": "04701"
+    },
+    "contact": {
+        "phone": "886.755.4667",
+        "servicePhone": "800129114"
+    },
+    "birthday": "1917-31-08",
+    "ip": "77.143.228.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Road responsibility opportunity teach stuff direction. History provide begin may.\nSimilar interview life tonight these grow beautiful. Mother no task enough show.",
+        "bio": "Wall real man. One human result fund those again.\nImportant certainly our last end family. First relate matter street him. Outside economic oil debate difference write I."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
