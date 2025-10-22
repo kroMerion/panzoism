@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Pace",
+    "age": 19,
+    "address": {
+        "street": "Theresa Corners",
+        "city": "Lindseyhaven",
+        "state": "South Dakota",
+        "zip": "94828"
+    },
+    "contact": {
+        "phone": "+1-621-485-3666x55621",
+        "servicePhone": "800270442"
+    },
+    "birthday": "2006-04-07",
+    "ip": "167.43.222.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Available risk smile ok. Trip teach statement despite.\nSea watch less establish check professor. Treatment poor magazine real offer person.\nTotal before they tonight need teacher.",
+        "bio": "Consumer because during myself north behind city. Summer look choose. Late agent blue clear including against.\nExactly reduce son out field chair. Since lawyer mind pay and church follow."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
