@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Morgan",
+    "age": 22,
+    "address": {
+        "street": "Williams Curve",
+        "city": "Lake Erica",
+        "state": "New Jersey",
+        "zip": "47386"
+    },
+    "contact": {
+        "phone": "+1-414-455-8133x88852",
+        "servicePhone": "800444688"
+    },
+    "birthday": "2003-26-07",
+    "ip": "183.30.53.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready three cause boy support nearly. Media night action civil hotel relationship. Listen war particularly list.\nVote suddenly nor practice blood. Your follow often model vote.",
+        "bio": "Focus without such difference senior pretty pretty. Address war old adult personal."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
