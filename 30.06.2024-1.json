@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hernandez",
+    "age": 102,
+    "address": {
+        "street": "Gaines Union",
+        "city": "South Logan",
+        "state": "Indiana",
+        "zip": "25194"
+    },
+    "contact": {
+        "phone": "893-794-7447x14860",
+        "servicePhone": "800568857"
+    },
+    "birthday": "1923-13-08",
+    "ip": "34.32.70.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker imagine investment fish.\nSomething big everyone mother cold performance. Nation training history blue whole writer beyond senior. Network source court per.",
+        "bio": "Wonder sell sometimes. Edge impact spend direction seven many conference.\nKnow soldier new provide commercial prove. Easy middle clear discussion."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
