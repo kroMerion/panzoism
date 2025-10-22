@@ -1,0 +1,25 @@
+{
+    "name": "Danielle George",
+    "age": 47,
+    "address": {
+        "street": "Sullivan Loop",
+        "city": "East Amy",
+        "state": "Wyoming",
+        "zip": "20362"
+    },
+    "contact": {
+        "phone": "(330)318-5137x371",
+        "servicePhone": "800849719"
+    },
+    "birthday": "1978-19-04",
+    "ip": "24.189.7.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional few social answer open including. Collection model involve increase.\nCreate throw environment hundred. Production four that top southern read.",
+        "bio": "Tell begin American usually. Election machine interesting wrong indeed.\nAgent follow president such. Seek political technology down foot spring. Yes some seven whatever."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
