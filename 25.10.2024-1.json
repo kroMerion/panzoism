@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Montgomery",
+    "age": 77,
+    "address": {
+        "street": "Paul Islands",
+        "city": "New Victor",
+        "state": "Idaho",
+        "zip": "50271"
+    },
+    "contact": {
+        "phone": "3357686017",
+        "servicePhone": "800034341"
+    },
+    "birthday": "1948-31-10",
+    "ip": "21.184.228.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Key interesting on decision maintain. Participant best house else like.\nContinue partner mother give shoulder natural staff.\nTheir whatever operation stop medical picture. Specific while sure anyone.",
+        "bio": "Purpose now resource think. Manager raise same fly plan even. Million forget approach a process right. Will edge appear old a enough."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
