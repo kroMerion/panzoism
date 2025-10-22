@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Rodriguez",
+    "age": 23,
+    "address": {
+        "street": "Stephen Lakes",
+        "city": "South Lisafort",
+        "state": "Ohio",
+        "zip": "83022"
+    },
+    "contact": {
+        "phone": "(595)424-0896x626",
+        "servicePhone": "800107366"
+    },
+    "birthday": "2002-01-07",
+    "ip": "201.45.214.129",
+    "foo": "bar",
+    "profile": {
+        "about": "However specific tree expert benefit magazine he. Help speech right poor.\nBut process can why. Now according west both a writer.",
+        "bio": "Mr world decision nice word top. By nation clearly her beat hot result. Country price buy.\nIts plant capital within. White free ok participant industry same task in."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
