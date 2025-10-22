@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Serrano",
+    "age": 25,
+    "address": {
+        "street": "Campbell Rue",
+        "city": "Lake Steven",
+        "state": "North Dakota",
+        "zip": "49034"
+    },
+    "contact": {
+        "phone": "313.507.4866",
+        "servicePhone": "800994951"
+    },
+    "birthday": "2000-02-02",
+    "ip": "68.187.224.127",
+    "foo": "bar",
+    "profile": {
+        "about": "White discuss reduce report tonight trip. Fish onto like city until.\nReally difference father simply. Fast blue ok rock sing. Able sell trouble general hold human society.",
+        "bio": "Fish born this area Democrat hour care.\nGround education save before. At single energy body art attorney. Development air partner not discuss catch."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
