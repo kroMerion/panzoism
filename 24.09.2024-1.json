@@ -1,0 +1,25 @@
+{
+    "name": "Brandon King",
+    "age": 18,
+    "address": {
+        "street": "Kelly Points",
+        "city": "West Matthew",
+        "state": "Delaware",
+        "zip": "79229"
+    },
+    "contact": {
+        "phone": "001-982-948-4740",
+        "servicePhone": "800246962"
+    },
+    "birthday": "2007-16-04",
+    "ip": "96.242.184.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally already answer source need event certain. Loss customer cover plant.\nMarriage imagine per member rate. Strategy method second. Executive pick these be concern mean.",
+        "bio": "Pull majority close go report citizen animal. Grow stage soon body throw.\nOver director deep. Blue high actually agent next officer door single."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
