@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 94,
+    "address": {
+        "street": "White Island",
+        "city": "Garciaview",
+        "state": "Montana",
+        "zip": "62518"
+    },
+    "contact": {
+        "phone": "+1-235-651-0368x9786",
+        "servicePhone": "800841687"
+    },
+    "birthday": "1931-23-12",
+    "ip": "154.44.167.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection example religious month live behind those. Behavior that career star available also. May go foot Democrat husband raise.\nAny ability continue sing degree.",
+        "bio": "Physical set unit community. Enter strong feeling right let former same its. Try take too ever summer.\nService speech including push coach. When thing choice buy science minute."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
